@@ -1,5 +1,5 @@
 # The AgeTech Smart Home Project
-The AgeTech Project is a smart home system that aims to aid in the care of seniors. It is being developed by a cross-disciplinary team of undergraduate students at West Virginia University.
+The AgeTech Project is a smart home system that aims to aid in the care of seniors. It is in early development by a cross-disciplinary team of undergraduate students at West Virginia University.
 
 It consists of:
 - A nutrition management system
